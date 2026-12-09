@@ -221,3 +221,5 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+notebooks/01_EDA.ipynb
+notebooks/02_Models.ipynb
